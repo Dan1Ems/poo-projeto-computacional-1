@@ -82,4 +82,4 @@ class Pacman(object):
         if direction is not STOP:
             if direction == self.direction * -1:
                 return True
-        return False        
+        return False
